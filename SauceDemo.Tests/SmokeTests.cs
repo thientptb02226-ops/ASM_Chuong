@@ -1,6 +1,7 @@
 using NUnit.Framework;
 using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
+using SauceDemo.Tests.Pages;
 
 namespace SauceDemo.Tests;
 
@@ -23,8 +24,8 @@ public class SmokeTests
     [Test]
     public void OpenSauceDemo_ShouldDisplaySwagLabsTitle()
     {
-        _driver.Navigate().GoToUrl("https://www.saucedemo.com/");
-        Assert.That(_driver.Title, Is.EqualTo("Swag Labs"));
+        var loginPage = new LoginPage(_driver).Open("https://www.saucedemo.com/");
+        Assert.That(loginPage.GetPageTitle(), Is.EqualTo("Swag Labs"));
     }
 
     [TearDown]
