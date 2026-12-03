@@ -11,6 +11,6 @@ public class SmokeTests : BaseTest
     public void OpenSauceDemo_ShouldDisplaySwagLabsTitle()
     {
         var loginPage = new LoginPage(Driver, Settings.TimeoutSeconds).Open(Settings.BaseUrl);
-        Assert.That(loginPage.GetPageTitle(), Is.EqualTo("Swag Labs - Intentional CI Red"));
+        Assert.That(loginPage.GetPageTitle(), Is.EqualTo("Swag Labs"));
     }
 }
