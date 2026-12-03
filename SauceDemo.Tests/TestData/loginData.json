@@ -1,0 +1,51 @@
+[
+  {
+    "CaseName": "TC01_Valid_StandardUser",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "ExpectSuccess": true,
+    "ExpectedError": ""
+  },
+  {
+    "CaseName": "TC02_Valid_PerformanceGlitchUser_SlowLoad",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "ExpectSuccess": true,
+    "ExpectedError": ""
+  },
+  {
+    "CaseName": "TC03_Error_LockedOutUser",
+    "Username": "locked_out_user",
+    "Password": "secret_sauce",
+    "ExpectSuccess": false,
+    "ExpectedError": "Sorry, this user has been locked out."
+  },
+  {
+    "CaseName": "TC04_Error_WrongPassword",
+    "Username": "standard_user",
+    "Password": "wrong_password",
+    "ExpectSuccess": false,
+    "ExpectedError": "Username and password do not match"
+  },
+  {
+    "CaseName": "TC05_Error_InvalidUsername",
+    "Username": "non_existent_user",
+    "Password": "secret_sauce",
+    "ExpectSuccess": false,
+    "ExpectedError": "Username and password do not match"
+  },
+  {
+    "CaseName": "TC06_Boundary_EmptyUsername",
+    "Username": "",
+    "Password": "secret_sauce",
+    "ExpectSuccess": false,
+    "ExpectedError": "Username is required"
+  },
+  {
+    "CaseName": "TC07_Boundary_EmptyPassword",
+    "Username": "standard_user",
+    "Password": "",
+    "ExpectSuccess": false,
+    "ExpectedError": "Password is required"
+  }
+]
