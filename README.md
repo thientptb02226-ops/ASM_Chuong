@@ -1,6 +1,6 @@
 # SauceDemo Automation Framework (.NET + Selenium + NUnit)
 
-[![.NET Selenium Automation Tests](https://github.com/thientptb02226-ops/saucedemo-automation-dotnet/actions/workflows/tests.yml/badge.svg)](https://github.com/thientptb02226-ops/saucedemo-automation-dotnet/actions/workflows/tests.yml)
+[![.NET Selenium Automation Tests](https://github.com/thientptb02226-ops/ASM_Chuong/actions/workflows/tests.yml/badge.svg)](https://github.com/thientptb02226-ops/ASM_Chuong/actions/workflows/tests.yml)
 
 Framework kiểm thử tự động End-to-End cho trang [SauceDemo](https://www.saucedemo.com/) được xây dựng theo kiến trúc **Page Object Model (POM)**, **Data-Driven (JSON)**, **chạy song song theo Fixture**, **chờ tường minh (`WebDriverWait`)**, tự động chụp ảnh màn hình khi test lỗi và tích hợp **CI/CD với GitHub Actions**.
 
@@ -63,8 +63,8 @@ Framework kiểm thử tự động End-to-End cho trang [SauceDemo](https://www
 
 ```bash
 # 1. Clone dự án
-git clone https://github.com/thientptb02226-ops/saucedemo-automation-dotnet.git
-cd saucedemo-automation-dotnet
+git clone https://github.com/thientptb02226-ops/ASM_Chuong.git
+cd ASM_Chuong
 
 # 2. Restore và Build
 dotnet restore
